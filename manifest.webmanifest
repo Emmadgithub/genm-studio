@@ -1,0 +1,18 @@
+{
+  "name": "GENM Studio — NCA-GENM Exam Prep",
+  "short_name": "GENM Studio",
+  "description": "Interactive NCA-GENM lessons, practice and study planner",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1018",
+  "theme_color": "#10151d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
